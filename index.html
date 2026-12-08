@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>750 Jahre Fleinheim · 150 Jahre Freiwillige Feuerwehr · 18.–20. Juni 2027</title>
+<meta name="description" content="Festwochenende 18.–20. Juni 2027 in Fleinheim: 750 Jahre Fleinheim und 150 Jahre Freiwillige Feuerwehr. Flyer zum Ansehen, Teilen und Drucken.">
+<meta name="author" content="Erik Strobl">
+<meta name="copyright" content="© 2026 Erik Strobl. Alle Rechte vorbehalten.">
+<!-- Nutzungsvorbehalt nach § 44b Abs. 3 UrhG / Art. 4 Abs. 3 DSM-RL: kein Text und Data Mining, kein KI-Training -->
+<meta name="robots" content="noai, noimageai">
+<meta name="tdm-reservation" content="1">
+<meta name="tdm-policy" content="https://github.com/ErStro/750-jahre-fleinheim/blob/main/LICENSE.md">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="750 Jahre Fleinheim · 18.–20. Juni 2027">
+<meta property="og:description" content="Festwochenende in Fleinheim: 750 Jahre Fleinheim und 150 Jahre Freiwillige Feuerwehr.">
+<meta property="og:image" content="https://erstro.github.io/750-jahre-fleinheim/flyer/flyer_vorschau.png">
+<meta property="og:url" content="https://erstro.github.io/750-jahre-fleinheim/">
+<link rel="license" href="https://github.com/ErStro/750-jahre-fleinheim/blob/main/LICENSE.md">
+<style>
+  :root {
+    --nacht: #0A3E73;
+    --blau: #0060A5;
+    --silber: #BFCAD6;
+    --silberhell: #EEF2F6;
+    --din: "DIN Condensed", "Bahnschrift Condensed", "Roboto Condensed", "Arial Narrow", sans-serif;
+    --text: "Avenir Next", Avenir, "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: var(--text); font-weight: 500; color: var(--nacht); background: #fff; line-height: 1.5; }
+  a { color: inherit; }
+  .wrap { width: min(1100px, 100% - 48px); margin-inline: auto; }
+
+  /* ---------- Kopf ---------- */
+  header { padding: clamp(48px, 9vw, 110px) 0 0; text-align: center; }
+  .eyebrow { font-weight: 700; letter-spacing: .22em; text-transform: uppercase; font-size: .8rem; color: var(--blau); margin: 0 0 18px; }
+  h1 { font-family: var(--din); font-stretch: condensed; font-weight: 700; margin: 0; line-height: .95;
+       font-size: clamp(2.6rem, 8.5vw, 6.2rem); letter-spacing: .01em; text-transform: uppercase; }
+  h1 .feuerwehr { display: block; color: var(--blau); font-size: .78em; margin-top: .12em; }
+  .badge { display: inline-flex; align-items: baseline; gap: .1em; font-family: var(--din); font-weight: 700;
+           font-size: clamp(5rem, 22vw, 15rem); line-height: .8; color: var(--nacht); margin-bottom: 26px; }
+  .badge span { color: var(--blau); }
+
+  /* ---------- Wasserstrahl ---------- */
+  .strahl { display: block; width: 100%; height: auto; margin-top: clamp(20px, 5vw, 60px); }
+  .strahl .spray { stroke-dasharray: 0 22; animation: spritz 2.4s linear infinite; }
+  .strahl .dash  { stroke-dasharray: 56 14; animation: spritz 3.2s linear infinite; }
+  @keyframes spritz { to { stroke-dashoffset: -70; } }
+  @media (prefers-reduced-motion: reduce) { .strahl .spray, .strahl .dash { animation: none; } }
+
+  /* ---------- Blaue Fläche ---------- */
+  .flaeche { background: var(--nacht); color: #fff; margin-top: -2px; padding-bottom: 90px; }
+  .datum { font-family: var(--din); font-weight: 700; font-size: clamp(3.2rem, 11vw, 8.6rem); line-height: .9; margin: 0; padding-top: 10px; }
+  .untertitel { color: var(--silber); font-weight: 600; font-size: clamp(1.3rem, 3.4vw, 2.3rem); margin: .15em 0 0; }
+  .programm { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 46px; }
+  .tag { border-top: 4px solid var(--silber); padding-top: 14px; }
+  .tag h3 { margin: 0 0 8px; color: var(--silber); font-size: .95rem; letter-spacing: .2em; text-transform: uppercase; font-weight: 700; }
+  .tag p { margin: 0; font-size: 1.2rem; font-weight: 600; line-height: 1.55; }
+
+  h2 { font-family: var(--din); font-weight: 700; text-transform: uppercase; font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 6px; line-height: 1; }
+  .lead { color: var(--silber); margin: 0 0 34px; max-width: 60ch; }
+
+  /* ---------- Flyer-Karten ---------- */
+  #flyer { padding-top: 90px; }
+  .karten { display: grid; grid-template-columns: repeat(2, 1fr); gap: 34px; }
+  .karte { background: #0d4886; border-radius: 6px; padding: 22px; display: flex; flex-direction: column; gap: 18px;
+           box-shadow: 0 20px 40px rgba(0,0,0,.25); }
+  .karte img { width: 100%; height: auto; display: block; border-radius: 2px; background: #fff;
+               transition: transform .35s ease; -webkit-user-drag: none; }
+  .karte:hover img { transform: translateY(-4px) rotate(-.4deg); }
+  .karte h3 { margin: 0; font-size: 1.15rem; }
+  .karte .info { margin: 0; color: var(--silber); font-size: .95rem; }
+  .knoepfe { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+  .knopf { text-decoration: none; font-weight: 700; font-size: .9rem; padding: 10px 16px; border-radius: 999px;
+           border: 2px solid var(--silber); color: #fff; transition: background .2s, color .2s; }
+  .knopf:hover, .knopf:focus-visible { background: var(--silber); color: var(--nacht); }
+  .knopf.haupt { background: #fff; border-color: #fff; color: var(--nacht); }
+  .knopf.haupt:hover, .knopf.haupt:focus-visible { background: var(--silber); border-color: var(--silber); }
+  .abstand { margin-top: 80px; }
+  .logokarte { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 34px; }
+  .logokarte img { padding: 28px; }
+  .logotext { display: flex; flex-direction: column; gap: 14px; }
+  .hinweis { margin-top: 40px; color: var(--silber); border-top: 4px solid var(--silber); padding-top: 16px; }
+  .hinweis a { color: #fff; }
+
+  /* ---------- Nutzung ---------- */
+  #nutzung { padding: 90px 0 70px; }
+  #nutzung .lead { color: #4b6585; }
+  .regeln { margin-top: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .regel { border-top: 4px solid var(--nacht); padding-top: 14px; }
+  .regel.nein { border-color: var(--blau); }
+  .regel strong { display: block; font-size: 1.05rem; margin-bottom: 4px; }
+  .regel p { margin: 0; color: #33506f; }
+  .symbol { font-family: var(--din); font-weight: 700; font-size: 2.2rem; line-height: 1; display: block; margin-bottom: 6px; }
+
+  footer { background: var(--silberhell); padding: 28px 0; font-size: .9rem; color: #33506f; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+
+  @media (max-width: 760px) {
+    .programm, .karten, .regeln, .logokarte { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Festwochenende · 18.–20. Juni 2027</p>
+    <h1>750 Jahre Fleinheim<span class="feuerwehr">150 Jahre Freiwillige Feuerwehr</span></h1>
+  </div>
+  <!-- Wasserstrahl wie auf dem Flyer: Fläche, Strahl, gestrichelte Linie, Gischt -->
+  <svg class="strahl" viewBox="0 -16 297 86" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,58 C95,-6 205,0 297,30 L297,70 L0,70 Z" fill="#0A3E73"/>
+    <path d="M0,51 C95,-13 205,-7 297,23" fill="none" stroke="#0A3E73" stroke-width="2.2"/>
+    <path class="dash"  d="M0,45 C95,-19 205,-13 297,17" fill="none" stroke="#0060A5" stroke-width="1.4" pathLength="700"/>
+    <path class="spray" d="M0,39 C95,-25 205,-19 297,11" fill="none" stroke="#4d8fc4" stroke-width="1.5" stroke-linecap="round" pathLength="700"/>
+  </svg>
+</header>
+
+<main class="flaeche">
+  <section class="wrap">
+    <p class="datum">18.–20. Juni 2027</p>
+    <p class="untertitel">Festwochenende in Fleinheim</p>
+
+    <div class="programm">
+      <div class="tag"><h3>Freitag 18.06.</h3><p>Festabend für<br>750 und 150 Jahre</p></div>
+      <div class="tag"><h3>Samstag 19.06.</h3><p>Dorfjugendcup<br>Nacht in Tracht</p></div>
+      <div class="tag"><h3>Sonntag 20.06.</h3><p>Fleinheimer Kinderfest<br>Großer Zapfenstreich</p></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="flyer">
+    <h2>Die Flyer</h2>
+    <p class="lead">Zum Ansehen, Teilen und Drucken. DIN A3, vektoriell und verlustfrei skalierbar bis A1. Die Druckdaten haben 3&nbsp;mm Beschnitt.</p>
+
+    <div class="karten">
+      <article class="karte">
+        <a href="flyer/flyer.pdf"><img src="flyer/flyer_vorschau.png" width="1286" height="1819" alt="Flyer: 750 Jahre Fleinheim, 150 Jahre Freiwillige Feuerwehr, 18. bis 20. Juni 2027" loading="lazy"></a>
+        <h3>Flyer</h3>
+        <p class="info">Großes Jubiläumslogo, Programm der drei Festtage.</p>
+        <div class="knoepfe">
+          <a class="knopf haupt" href="flyer/flyer.pdf">PDF ansehen</a>
+          <a class="knopf" href="flyer/flyer_druck_3mm.pdf" download>Druckdaten</a>
+          <a class="knopf" href="flyer/flyer.png" download>Bild (PNG)</a>
+        </div>
+      </article>
+
+      <article class="karte">
+        <a href="flyer/flyer_infofeld.pdf"><img src="flyer/flyer_infofeld_vorschau.png" width="1286" height="1819" alt="Flyer mit Infofeld: 750 Jahre Fleinheim, 18. bis 20. Juni 2027" loading="lazy"></a>
+        <h3>Flyer mit Infofeld</h3>
+        <p class="info">Kleinerer Kopf, großes Datum und Platz für eigene Angaben.</p>
+        <div class="knoepfe">
+          <a class="knopf haupt" href="flyer/flyer_infofeld.pdf">PDF ansehen</a>
+          <a class="knopf" href="flyer/flyer_infofeld_druck_3mm.pdf" download>Druckdaten</a>
+          <a class="knopf" href="flyer/flyer_infofeld.png" download>Bild (PNG)</a>
+        </div>
+      </article>
+    </div>
+
+    <h2 class="abstand" id="logo">Das Logo</h2>
+    <p class="lead">Das Jubiläumslogo einzeln, mit transparentem Hintergrund. Als Vektor (PDF, SVG) in jeder Größe scharf.</p>
+    <article class="karte logokarte">
+      <a href="logo/logo750.svg"><img src="logo/logo750_vorschau.png" width="900" height="531" alt="Jubiläumslogo 750 mit dem Wappen von Fleinheim" loading="lazy"></a>
+      <div class="logotext">
+        <h3>Jubiläumslogo „750“</h3>
+        <p class="info">Bitte nur unverändert verwenden: nicht verzerren, umfärben oder mit anderen Grafiken kombinieren.</p>
+        <div class="knoepfe">
+          <a class="knopf haupt" href="logo/logo750.pdf" download>PDF (Vektor)</a>
+          <a class="knopf" href="logo/logo750.svg" download>SVG</a>
+          <a class="knopf" href="logo/logo750.png" download>PNG (3000 px)</a>
+        </div>
+      </div>
+    </article>
+
+    <p class="hinweis">Weitere Informationen zur Bewirtung und zum Ablauf des Festes gibt es in Kürze auf
+      <a href="https://www.nattheim.de">www.nattheim.de</a>.</p>
+  </section>
+</main>
+
+<section id="nutzung">
+  <div class="wrap">
+    <h2>Nutzung</h2>
+    <div class="regeln">
+      <div class="regel">
+        <span class="symbol">✓</span>
+        <strong>Festbeteiligte</strong>
+        <p>Gemeinde, Ortschaftsverwaltung, Feuerwehr und die beteiligten Vereine dürfen Flyer und Logo drucken, veröffentlichen und für das Fest einsetzen.</p>
+      </div>
+      <div class="regel">
+        <span class="symbol">✓</span>
+        <strong>Alle</strong>
+        <p>Flyer unverändert teilen, um auf das Fest hinzuweisen – gerne per WhatsApp, Link oder Aushang.</p>
+      </div>
+      <div class="regel nein">
+        <span class="symbol">✕</span>
+        <strong>Nicht ohne Genehmigung</strong>
+        <p>Kommerzielle Nutzung, Bearbeitung und jede Verwendung mit KI, ob als Vorlage, in KI-Flyern oder zum Training.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Erik Strobl · Alle Rechte vorbehalten</span>
+    <span><a href="https://github.com/ErStro/750-jahre-fleinheim">Quelle auf GitHub</a> · <a href="https://www.nattheim.de">www.nattheim.de</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
