@@ -19,6 +19,10 @@ als PDF, SVG und PNG.
 | **Flyer** | [flyer.pdf](flyer/flyer.pdf) | [flyer_druck_3mm.pdf](flyer/flyer_druck_3mm.pdf) | [flyer.png](flyer/flyer.png) |
 | **Flyer mit Infofeld** | [flyer_infofeld.pdf](flyer/flyer_infofeld.pdf) | [flyer_infofeld_druck_3mm.pdf](flyer/flyer_infofeld_druck_3mm.pdf) | [flyer_infofeld.png](flyer/flyer_infofeld.png) |
 
+### Instagram-Story
+
+Der Flyer im Story-Format 1080 × 1920: [flyer_story.png](story/flyer_story.png)
+
 ### Logo
 
 <p align="center"><img src="logo/logo750_vorschau.png" alt="Jubiläumslogo 750" width="50%"></p>

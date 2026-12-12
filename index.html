@@ -82,6 +82,8 @@
   .logokarte { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 34px; }
   .logokarte img { padding: 28px; }
   .logotext { display: flex; flex-direction: column; gap: 14px; }
+  .storykarte { grid-template-columns: minmax(0, 300px) 1fr; }
+  .storykarte img { aspect-ratio: 9 / 16; border-radius: 10px; padding: 0; }
   .hinweis { margin-top: 40px; color: var(--silber); border-top: 4px solid var(--silber); padding-top: 16px; }
   .hinweis a { color: #fff; }
 
@@ -100,6 +102,7 @@
 
   @media (max-width: 760px) {
     .programm, .karten, .regeln, .logokarte { grid-template-columns: 1fr; }
+    .storykarte img { max-width: 300px; margin-inline: auto; }
   }
 </style>
 </head>
@@ -158,6 +161,19 @@
         </div>
       </article>
     </div>
+
+    <h2 class="abstand" id="story">Für die Instagram-Story</h2>
+    <p class="lead">Der Flyer im Story-Format 1080&nbsp;×&nbsp;1920. Oben und unten ist mehr Platz, damit die Bedienelemente von Instagram nichts verdecken.</p>
+    <article class="karte logokarte storykarte">
+      <a href="story/flyer_story.png"><img src="story/flyer_story_vorschau.png" width="540" height="960" alt="Instagram-Story: Flyer 750 Jahre Fleinheim, 150 Jahre Freiwillige Feuerwehr, 18. bis 20. Juni 2027" loading="lazy"></a>
+      <div class="logotext">
+        <h3>Flyer als Story</h3>
+        <p class="info">Herunterladen, in Instagram als Story hochladen, fertig. Unten im blauen Feld ist Platz für Sticker, Umfragen oder einen Link.</p>
+        <div class="knoepfe">
+          <a class="knopf haupt" href="story/flyer_story.png" download>PNG (1080 × 1920)</a>
+        </div>
+      </div>
+    </article>
 
     <h2 class="abstand" id="logo">Das Logo</h2>
     <p class="lead">Das Jubiläumslogo einzeln, mit transparentem Hintergrund. Als Vektor (PDF, SVG) in jeder Größe scharf.</p>
